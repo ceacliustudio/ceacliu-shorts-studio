@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ceacliu Shorts Studio – songs + images → TikTok & YouTube Shorts on autopilot</title>
+<meta name="description" content="Windows app that turns your songs and images into vertical Shorts, schedules them and sends them to your phone for one-tap posting. You only approve.">
+<link rel="icon" href="logo.png">
+<meta property="og:image" content="poster.jpg">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#1f2a44;background:#f7f4ef;line-height:1.55}
+a{color:#ff7a3d}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{background:radial-gradient(900px 500px at 10% 0%,#ffe4d4,transparent 60%),radial-gradient(700px 500px at 100% 100%,#dfe8ff,transparent 60%)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:1px;font-size:14px;text-transform:uppercase;color:#ff7a3d}
+.brand img{width:40px;height:40px;border-radius:50%}
+.lang button{border:1px solid #c9cedb;background:#fff;border-radius:20px;padding:6px 12px;cursor:pointer;font-weight:600}
+.lang button.on{background:#1f2a44;color:#fff;border-color:#1f2a44}
+.hero{padding:40px 0 70px;text-align:center}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.05;letter-spacing:-1px}
+.sub{font-size:21px;margin:18px auto 0;max-width:720px;color:#3c4763}
+.sub b{color:#ff7a3d}
+video.promo{width:100%;max-width:960px;border-radius:18px;margin-top:36px;box-shadow:0 30px 80px rgba(31,42,68,.25);background:#000}
+.btn{display:inline-block;background:#ff7a3d;color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:14px 26px;margin:28px 6px 0}
+.btn.dark{background:#1f2a44}
+section{padding:70px 0}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.5px;margin-bottom:28px;text-align:center}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 8px 24px rgba(31,42,68,.08)}
+.card .n{display:inline-block;background:#1f2a44;color:#fff;border-radius:20px;padding:2px 12px;font-size:13px;font-weight:700;margin-bottom:10px}
+.card h3{font-size:19px;margin-bottom:6px}
+.shots{display:grid;gap:26px}
+.shots figure{background:#fff;border-radius:16px;padding:14px;box-shadow:0 8px 24px rgba(31,42,68,.08)}
+.shots img{width:100%;border-radius:10px;display:block}
+.shots figcaption{padding:10px 4px 0;color:#3c4763}
+.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.clips video{width:100%;border-radius:16px;background:#1f2a44;aspect-ratio:9/16}
+ul.check{list-style:none}
+ul.check li{padding-left:30px;position:relative;margin:9px 0}
+ul.check li:before{content:"✓";position:absolute;left:0;color:#22a55a;font-weight:800}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.buy{background:#1f2a44;color:#fff;text-align:center;border-radius:24px;padding:50px 24px}
+.buy .price{font-size:54px;font-weight:800}
+.buy p{color:#c9d1e6}
+footer{padding:40px 0;text-align:center;color:#6b7590;font-size:14px}
+[data-ro]{display:none}
+body.ro [data-ro]{display:revert}
+body.ro [data-en]{display:none}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<nav><div class="brand"><img src="logo.png" alt="">Ceacliu Studios</div>
+<div class="lang"><button id="en" class="on">EN</button> <button id="ro">RO</button></div></nav>
+<div class="hero">
+<h1>Ceacliu Shorts Studio</h1>
+<p class="sub" data-en>Your songs + images → TikTok &amp; YouTube Shorts. <b>On autopilot. You only approve.</b></p>
+<p class="sub" data-ro>Melodiile și imaginile tale → TikTok &amp; YouTube Shorts. <b>Pe pilot automat. Tu doar aprobi.</b></p>
+<video class="promo" src="promo.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+<div><a class="btn" href="#buy"><span data-en>Get it – $19</span><span data-ro>Cumpără – $19</span></a>
+<a class="btn dark" href="#how"><span data-en>How it works</span><span data-ro>Cum funcționează</span></a></div>
+</div></div></header>
+
+<section id="how"><div class="wrap">
+<h2 data-en>How it works</h2><h2 data-ro>Cum funcționează</h2>
+<div class="steps">
+<div class="card"><span class="n">1</span><h3 data-en>Drop in your files</h3><h3 data-ro>Pui fișierele</h3>
+<p data-en>A folder of songs (MP3/WAV), lyrics and images.</p><p data-ro>Un folder cu melodii (MP3/WAV), versuri și imagini.</p></div>
+<div class="card"><span class="n">2</span><h3 data-en>It makes the clips</h3><h3 data-ro>Face clipurile</h3>
+<p data-en>Matches images to songs, finds the chorus, renders 1080×1920 with your logo.</p><p data-ro>Potrivește imaginile cu melodiile, găsește refrenul, randează 1080×1920 cu logo-ul tău.</p></div>
+<div class="card"><span class="n">3</span><h3 data-en>You approve</h3><h3 data-ro>Tu aprobi</h3>
+<p data-en>Watch, edit the caption if you want, click APPROVE.</p><p data-ro>Te uiți, modifici textul dacă vrei, apeși APROBĂ.</p></div>
+<div class="card"><span class="n">4</span><h3 data-en>Scheduled</h3><h3 data-ro>Programat</h3>
+<p data-en>e.g. 4 clips a day inside your posting hours, never at night.</p><p data-ro>de ex. 4 clipuri pe zi în orele tale, niciodată noaptea.</p></div>
+<div class="card"><span class="n">5</span><h3 data-en>Post from your phone</h3><h3 data-ro>Postezi de pe telefon</h3>
+<p data-en>Notification → one tap opens TikTok or YouTube with the clip and caption ready.</p><p data-ro>Notificare → o atingere deschide TikTok sau YouTube cu clipul și textul gata.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2 data-en>Screenshots</h2><h2 data-ro>Capturi</h2>
+<div class="shots">
+<figure><img src="1-approve.jpg" alt="Approval queue" loading="lazy"><figcaption data-en>Approval queue – clip preview, captions for TikTok and YouTube, APPROVE or make another.</figcaption><figcaption data-ro>Lista de aprobare – previzualizare, texte pentru TikTok și YouTube, APROBĂ sau fă altul.</figcaption></figure>
+<figure><img src="2-schedule.jpg" alt="Schedule" loading="lazy"><figcaption data-en>Schedule – start/stop autopilot, posting times, phone pairing.</figcaption><figcaption data-ro>Programare – pornești/oprești pilotul automat, orele de postare, legarea telefonului.</figcaption></figure>
+<figure><img src="3-images.jpg" alt="Images" loading="lazy"><figcaption data-en>Images – auto-linked to songs, tags, filters, duplicates.</figcaption><figcaption data-ro>Imagini – legate automat de melodii, etichete, filtre, duplicate.</figcaption></figure>
+<figure><img src="4-songs.jpg" alt="Songs" loading="lazy"><figcaption data-en>Songs – lyrics, chorus start (detected or set by you).</figcaption><figcaption data-ro>Melodii – versuri, începutul refrenului (detectat sau setat de tine).</figcaption></figure>
+<figure><img src="5-settings.jpg" alt="Settings" loading="lazy"><figcaption data-en>Settings – clips per day, hours, clip length, caption templates, language.</figcaption><figcaption data-ro>Setări – clipuri pe zi, ore, durată, șabloane de text, limbă.</figcaption></figure>
+</div></div></section>
+
+<section><div class="wrap">
+<h2 data-en>Real clips made with it</h2><h2 data-ro>Clipuri reale făcute cu el</h2>
+<div class="clips">
+<video src="clip_Hop.mp4" poster="clip_Hop.jpg" controls playsinline preload="none"></video>
+<video src="clip_CocoSiRokoDanseaza.mp4" poster="clip_CocoSiRokoDanseaza.jpg" controls playsinline preload="none"></video>
+<video src="clip_BroscuteleSarPeLoc.mp4" poster="clip_BroscuteleSarPeLoc.jpg" controls playsinline preload="none"></video>
+<video src="clip_VacantaDeIarna.mp4" poster="clip_VacantaDeIarna.jpg" controls playsinline preload="none"></video>
+</div>
+<p style="text-align:center;margin-top:14px;color:#6b7590" data-en>Example channel: Ceacliu Kids – original children's songs.</p>
+<p style="text-align:center;margin-top:14px;color:#6b7590" data-ro>Canal exemplu: Ceacliu Kids – cântece originale pentru copii.</p>
+</div></section>
+
+<section><div class="wrap two">
+<div class="card"><h3 data-en>What you get</h3><h3 data-ro>Ce primești</h3><ul class="check" data-en>
+<li>Windows desktop app (Python source included)</li><li>Android companion app (APK)</li><li>English &amp; Română interface and guides</li><li>One-click installer for Python and FFmpeg</li></ul>
+<ul class="check" data-ro><li>Aplicația Windows (cu cod sursă Python)</li><li>Aplicația Android de însoțire (APK)</li><li>Interfață și ghiduri în engleză și română</li><li>Instalare Python și FFmpeg dintr-un clic</li></ul></div>
+<div class="card"><h3 data-en>Requirements &amp; good to know</h3><h3 data-ro>Cerințe și bine de știut</h3><ul class="check" data-en>
+<li>Windows 10/11, Python 3.10+, FFmpeg</li><li>Android 8+ for the phone app</li><li>Same Wi-Fi, or free Tailscale to receive clips anywhere</li><li>No passwords or API keys – you post with the official apps</li><li>Runs on your PC: no cloud, no subscription</li></ul>
+<ul class="check" data-ro><li>Windows 10/11, Python 3.10+, FFmpeg</li><li>Android 8+ pentru aplicația de telefon</li><li>Același Wi-Fi sau Tailscale gratuit ca să primești clipurile oriunde</li><li>Fără parole sau chei API – postezi cu aplicațiile oficiale</li><li>Rulează pe PC-ul tău: fără cloud, fără abonament</li></ul></div>
+</div></section>
+
+<section id="buy"><div class="wrap"><div class="buy">
+<div class="price">$19</div>
+<p data-en>One-time purchase. Choose your store:</p><p data-ro>Plată o singură dată. Alege magazinul:</p>
+<a class="btn" href="GUMROAD_URL">Gumroad</a><a class="btn" href="PAYHIP_URL">Payhip</a><a class="btn" href="CODESTER_URL">Codester</a>
+</div></div></section>
+
+<footer>© 2026 Ceacliu Studios · <a href="https://github.com/ceacliustudio">github.com/ceacliustudio</a><br>
+<span data-en>TikTok and YouTube are trademarks of their owners. This app is not affiliated with them.</span>
+<span data-ro>TikTok și YouTube sunt mărci ale proprietarilor lor. Aplicația nu este afiliată cu ele.</span></footer>
+<script>
+function setLang(l){document.body.classList.toggle('ro',l==='ro');document.documentElement.lang=l;
+document.getElementById('en').classList.toggle('on',l!=='ro');document.getElementById('ro').classList.toggle('on',l==='ro');
+try{localStorage.setItem('lang',l)}catch(e){}}
+document.getElementById('en').onclick=function(){setLang('en')};document.getElementById('ro').onclick=function(){setLang('ro')};
+var s=null;try{s=localStorage.getItem('lang')}catch(e){}
+setLang(s||((navigator.language||'').slice(0,2)==='ro'?'ro':'en'));
+</script>
+</body>
+</html>
